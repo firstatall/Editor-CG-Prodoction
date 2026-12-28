@@ -2,6 +2,13 @@
 
 For when the user supplies still images (GPT / Midjourney renders, moodboards, frames from a reference video). Structure adapted from `charlie947/motion-graphics-skills` reference-to-motion (MIT).
 
+## 0. Where guide images come from (no extra cost)
+
+1. **Canva connector** (`mcp__Canva__generate-image`, `upscale-image`, `separate-image-layers`): generate style frames and concept art directly from this session, using the user's existing Canva plan AI quota. Write the full image prompt yourself (16:9, "no text, no logos, no watermark"). Upscale 4× before using an image as a 2.5D plate; `separate-image-layers` gives a quick layer split for parallax.
+2. **ChatGPT by hand**: write the prompts, the user pastes them into their own ChatGPT and sends the images back. No API key needed.
+3. **Our own 3D engine** (`tools/cg-render-3d`): render style frames directly; always free and fully controllable.
+An OpenAI API key (paid, separate from ChatGPT) or an IMG.LY sign-in are optional extras, not required.
+
 ## 1. Sort each image
 
 - **LOOK reference**: gives palette, light, materials, typography feel. Most AI guide images are this.
