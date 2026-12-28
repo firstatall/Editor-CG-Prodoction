@@ -6,6 +6,8 @@ Code lives in `tools/cg-render-3d/` (three.js scenes) and `tools/cg-render/` (2D
 
 - Chromium: `/opt/pw-browsers/chromium-*/chrome-linux/chrome`, Playwright global (`NODE_PATH=/opt/node22/lib/node_modules`). WebGL needs `--use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist`.
 - ES modules need HTTP: `npx http-server -p 8123 -s -c-1 .` (file:// blocks module imports).
+- Cloud environment **Editor-CG-Prodoction** (personal) also allows `api.firecrawl.dev`, `api.higgsfield.ai`, `remotion.media`, `storage.googleapis.com`, and its setup script installs numpy, higgsfield-client, firecrawl-cli and the Remotion project. Node CLIs (firecrawl, remotion) need `export NODE_USE_ENV_PROXY=1` or their downloads fail with "fetch failed".
+- Firecrawl keyless free tier works for `search` / `scrape` / `interact` (rate-limited); `crawl`, `map`, `download` need `firecrawl login --browser`.
 - Network: npm, PyPI, Google Fonts (TTF via `fonts.googleapis.com` with a plain curl UA) and raw.githubusercontent.com work. Stock sites (Pexels, Pixabay, Freepik, Envato, Poly Haven, jsdelivr, unpkg) are blocked; ask the user to allow a host in the environment settings or upload assets.
 - Speed: ~2.5-3.5 s per 1080p frame with bloom on 4 CPUs (SwiftShader). Two parallel workers ≈ 1.6× throughput. Budget before promising times.
 - The container can be replaced between sessions: anything not pushed is lost. Push code; re-render video when needed.
