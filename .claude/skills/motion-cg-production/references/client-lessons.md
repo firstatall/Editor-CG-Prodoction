@@ -8,7 +8,7 @@ Feedback history, newest last. Apply all of it from the first pass of any new cl
 | 2 | 24 clips incl. supers, lower thirds | "สคริปต์มีวงเล็บ (Motiongraphic) ให้ไว้" | Ignored the script's scope markers | Only `(Motiongraphic)` items |
 | 3 | 2D canvas clips | "ดูเด็กน้อยหัดตัดต่อ ไม่อลังการ ไม่ใช่ระดับประเทศ" | Flat 2D, no depth/light/camera | 3D, bloom, depth, grade, grain, cinematic camera |
 | 4 | three.js 3D v2 | "ยังไม่เนียน เก็บงานไม่เรียบร้อย แข็งเกินไป" | No motion blur; camera stops at every keyframe; counters snap; hard pops and a flat full-screen flash; leftover artefacts (thread tail on end card, frozen streaks) | Motion blur always; spline camera; odometer counters; eased flashes; critic loop before delivery |
-| 5 | (pending) | Client will send GPT guide images per scene | — | Follow image-guide-to-motion.md |
+| 5 | — | Clip 1 closed by the client (Dec 2026); guide-image idea dropped for now | — | If guide images come for a future clip, follow image-guide-to-motion.md |
 
 ## Project facts
 
