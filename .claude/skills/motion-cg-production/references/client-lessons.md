@@ -9,6 +9,7 @@ Feedback history, newest last. Apply all of it from the first pass of any new cl
 | 3 | 2D canvas clips | "ดูเด็กน้อยหัดตัดต่อ ไม่อลังการ ไม่ใช่ระดับประเทศ" | Flat 2D, no depth/light/camera | 3D, bloom, depth, grade, grain, cinematic camera |
 | 4 | three.js 3D v2 | "ยังไม่เนียน เก็บงานไม่เรียบร้อย แข็งเกินไป" | No motion blur; camera stops at every keyframe; counters snap; hard pops and a flat full-screen flash; leftover artefacts (thread tail on end card, frozen streaks) | Motion blur always; spline camera; odometer counters; eased flashes; critic loop before delivery |
 | 5 | — | Clip 1 closed by the client (Dec 2026); guide-image idea dropped for now | — | If guide images come for a future clip, follow image-guide-to-motion.md |
+| 6 | Canva AI test style frame (green thread over a dark-glass Thailand map) | "ภาพ Canva ใช้ได้" | — | Canva generate-image is an approved source for guide images / style frames |
 
 ## Project facts
 
